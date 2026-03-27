@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato Clone - Discover the best food & drinks</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Auth Modal -->
+    <div class="modal-overlay" id="authModal">
+        <div class="modal">
+            <i class="fas fa-times close-btn" id="closeModalBtn"></i>
+            <h2>Login</h2>
+            <div class="form-group">
+                <input type="text" placeholder="Phone, email or username">
+            </div>
+            <button class="btn-primary">Send One Time Password</button>
+            <div class="modal-footer">
+                or <a href="#">continue with Email</a><br><br>
+                New to Zomato? <a href="#">Create account</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <nav>
+            <a href="#" class="nav-links">Get the App</a>
+            <div class="nav-links">
+                <a href="#">Investor Relations</a>
+                <a href="#">Add restaurant</a>
+                <a href="#" class="auth-link">Log in</a>
+                <a href="#" class="auth-link">Sign up</a>
+            </div>
+        </nav>
+
+        <h1>zomato</h1>
+        <p>Discover the best food & drinks</p>
+
+        <div class="search-container">
+            <div class="location">
+                <i class="fas fa-map-marker-alt"></i>
+                <input type="text" placeholder="New York City">
+                <i class="fas fa-caret-down location-caret"></i>
+            </div>
+            <div class="search">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="Search for restaurant, cuisine or a dish">
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Food Items (Inspiration) -->
+        <h2 class="section-title">Inspiration for your first order</h2>
+        <div class="food-items-container" id="food-items">
+            <!-- Populated by JS -->
+        </div>
+
+        <!-- Banners / Carousel -->
+        <div class="carousel" id="carousel">
+            <!-- Populated by JS -->
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn"><i class="fas fa-sliders-h"></i> Filters</button>
+            <button class="filter-btn">Rating: 4.0+</button>
+            <button class="filter-btn">Pure Veg</button>
+            <button class="filter-btn">Cuisines <i class="fas fa-chevron-down filter-chevron"></i></button>
+            <button class="filter-btn">Price <i class="fas fa-chevron-down filter-chevron"></i></button>
+        </div>
+
+        <!-- Restaurants List -->
+        <h2 class="section-title">Delivery Restaurants in Your Area</h2>
+        <div class="restaurant-grid" id="restaurant-grid">
+            <!-- Skeleton items initially -->
+            <div class="card">
+                <div class="card-img skeleton"></div>
+                <div class="card-body">
+                    <div class="skeleton skeleton-title"></div>
+                    <div class="skeleton skeleton-subtitle"></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img skeleton"></div>
+                <div class="card-body">
+                    <div class="skeleton skeleton-title"></div>
+                    <div class="skeleton skeleton-subtitle"></div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img skeleton"></div>
+                <div class="card-body">
+                    <div class="skeleton skeleton-title"></div>
+                    <div class="skeleton skeleton-subtitle"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Popular Locations -->
+        <h2 class="section-title locations-title">Popular localities in and around New York</h2>
+        <div class="locations-grid" id="locations-grid">
+            <!-- Populated by JS -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h2 class="footer-logo">zomato</h2>
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>ABOUT ZOMATO</h4>
+                    <ul>
+                        <li><a href="#">Who We Are</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Work With Us</a></li>
+                        <li><a href="#">Investor Relations</a></li>
+                        <li><a href="#">Report Fraud</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>ZOMAVERSE</h4>
+                    <ul>
+                        <li><a href="#">Zomato</a></li>
+                        <li><a href="#">Blinkit</a></li>
+                        <li><a href="#">Feeding India</a></li>
+                        <li><a href="#">Hyperpure</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>FOR RESTAURANTS</h4>
+                    <ul>
+                        <li><a href="#">Partner With Us</a></li>
+                        <li><a href="#">Apps For You</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>LEARN MORE</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>SOCIAL LINKS</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>By continuing past this page, you agree to our Terms of Service, Cookie Policy, Privacy Policy and
+                    Content Policies. All trademarks are properties of their respective owners. 2008-2026 © Zomato™ Ltd.
+                    All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
